@@ -1,0 +1,220 @@
+{
+  "site": {
+    "appName": "LibriAir",
+    "languageLabel": "语言",
+    "languages": {
+      "en": "English",
+      "zh-Hans": "简体中文"
+    }
+  },
+  "pages": {
+    "privacy": {
+      "browserTitle": "LibriAir 隐私政策",
+      "title": "LibriAir 隐私政策",
+      "lastUpdatedLabel": "最后更新：",
+      "lastUpdatedDate": "2026 年 4 月 17 日",
+      "translationNotice": "本中文版本为便于理解而提供。如与你的法律合规策略需要保持一致，可在发布时声明英文版本为准。",
+      "intro": [
+        "本隐私政策说明你在使用 LibriAir 时，LibriAir 如何处理相关数据。"
+      ],
+      "sections": [
+        {
+          "heading": "关于我们",
+          "paragraphs": [
+            "LibriAir 由独立开发者开发和运营。如有隐私相关问题，请联系 <a href=\"mailto:support@frank-s-chen.link\">support@frank-s-chen.link</a>。"
+          ]
+        },
+        {
+          "heading": "LibriAir 处理的数据",
+          "paragraphs": [
+            "根据你使用的功能不同，LibriAir 可能处理以下类别的数据："
+          ],
+          "list": [
+            "<strong>书库与阅读数据：</strong>导入的书籍和漫画、文件元数据、阅读进度、书签、阅读器偏好、阅读洞察以及成就数据。",
+            "<strong>漫画源配置数据：</strong>源名称、源类型、端点、路径以及相关配置详情。",
+            "<strong>购买权益数据：</strong>用于解锁付费功能的 App Store 购买状态。",
+            "<strong>支持诊断数据：</strong>应用版本与构建号、设备型号与系统、语言环境与时区、可用磁盘空间、书库数量、当前应用与阅读器设置，以及你联系支持时附带的最近漫画源错误信息。"
+          ]
+        },
+        {
+          "heading": "LibriAir 如何使用数据",
+          "list": [
+            "提供核心阅读、书库、导入和缓存功能。",
+            "恢复你的阅读位置和设置。",
+            "在你的设备之间启用可选的 iCloud 同步。",
+            "通过 Apple 服务验证应用内购买权益。",
+            "在你请求支持时诊断并解决问题。"
+          ]
+        },
+        {
+          "heading": "数据存储位置",
+          "paragraphs": [
+            "默认情况下，LibriAir 将应用数据存储在你的设备本地，包括你导入的内容以及相关应用状态。"
+          ]
+        },
+        {
+          "heading": "iCloud 与云同步",
+          "paragraphs": [
+            "如果你启用 iCloud 同步，LibriAir 会通过 Apple iCloud 服务（包括 CloudKit 与 iCloud 键值机制）同步选定的应用数据。根据你的同步选项，同步数据可能包括书籍、阅读进度、选定设置以及漫画源配置数据。",
+            "在支持的凭据流程中，凭据可能存储在钥匙串中；当对应功能与同步选项启用时，这些凭据也可能通过 iCloud Keychain 同步。"
+          ]
+        },
+        {
+          "heading": "应用内购买",
+          "paragraphs": [
+            "LibriAir 使用 Apple StoreKit 处理应用内购买。支付处理由 Apple 完成。LibriAir 不会接收你的完整支付卡信息。"
+          ]
+        },
+        {
+          "heading": "支持邮件与诊断",
+          "paragraphs": [
+            "当你使用应用内支持邮件流程时，LibriAir 会准备一份诊断附件以帮助排查问题。是否发送该邮件由你决定；如果你不发送，诊断信息不会发送给开发者。"
+          ]
+        },
+        {
+          "heading": "崩溃与稳定性信息",
+          "paragraphs": [
+            "LibriAir 可以发送崩溃诊断信息以帮助识别并修复稳定性问题。如果你启用了可选的诊断事件共享，LibriAir 还可能发送近期技术事件日志（例如同步事件或支持流程事件）以帮助复现问题。LibriAir 不会在这些诊断中发送书籍或漫画文件内容。"
+          ]
+        },
+        {
+          "heading": "数据共享与出售",
+          "paragraphs": [
+            "LibriAir 不会出售个人数据。只有在提供应用功能、通过 Apple 处理交易、通过 Apple 服务提供 iCloud 同步、响应你主动发起的支持请求，或履行法律义务时，相关数据才会被共享。"
+          ]
+        },
+        {
+          "heading": "保存期限",
+          "paragraphs": [
+            "本地存储的数据会保留在你的设备上，直到你删除内容、在可用情况下清除应用数据，或卸载应用。同步到 iCloud 的数据可能会根据 Apple 的保留行为以及你的 iCloud 账户设置继续保留在你的账户中。"
+          ]
+        },
+        {
+          "heading": "你的选择",
+          "list": [
+            "在 LibriAir 设置中启用或禁用 iCloud 同步。",
+            "选择是否通过支持邮件发送诊断信息。",
+            "从设备中删除导入内容和应用数据。"
+          ]
+        },
+        {
+          "heading": "儿童隐私",
+          "paragraphs": [
+            "LibriAir 并非面向你所在地区适用法律规定最低年龄以下的儿童。"
+          ]
+        },
+        {
+          "heading": "政策变更",
+          "paragraphs": [
+            "本隐私政策可能会不时更新。更新后的版本将包含修订后的“最后更新”日期。"
+          ]
+        },
+        {
+          "heading": "联系我们",
+          "paragraphs": [
+            "如有隐私相关问题或请求，请联系 <a href=\"mailto:support@frank-s-chen.link\">support@frank-s-chen.link</a>。"
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "browserTitle": "LibriAir 条款与条件",
+      "title": "LibriAir 条款与条件",
+      "lastUpdatedLabel": "最后更新：",
+      "lastUpdatedDate": "2026 年 4 月 17 日",
+      "translationNotice": "本中文版本为便于理解而提供。如你希望保持法律文本单一权威版本，建议在正式发布时声明英文版本优先。",
+      "intro": [
+        "本条款与条件适用于你对 LibriAir 应用的使用。"
+      ],
+      "sections": [
+        {
+          "heading": "接受条款",
+          "paragraphs": [
+            "当你下载、安装或使用 LibriAir 时，即表示你同意本条款与条件。如果你不同意，请不要使用本应用。"
+          ]
+        },
+        {
+          "heading": "许可与使用",
+          "paragraphs": [
+            "LibriAir 向你授予一项个人的、非独占的、不可转让的、可撤销的许可，允许你依照本条款和适用法律使用本应用。"
+          ]
+        },
+        {
+          "heading": "你的内容与责任",
+          "paragraphs": [
+            "你应对通过 LibriAir 导入、阅读或连接的内容负责，包括书籍、漫画以及远程来源（如 SMB、WebDAV 和 OPDS）。",
+            "你声明你拥有访问和使用该等内容所需的权利或许可。"
+          ]
+        },
+        {
+          "heading": "付费功能与应用内购买",
+          "paragraphs": [
+            "LibriAir 通过 Apple 应用内购买提供付费功能。计费、支付处理和退款遵循 Apple 的规则和政策。已购功能访问可能取决于权益验证是否成功。"
+          ]
+        },
+        {
+          "heading": "iCloud 与同步功能",
+          "paragraphs": [
+            "部分功能允许通过 Apple iCloud 服务同步选定的应用数据。同步是否可用取决于你的 Apple 账户状态、设备配置、网络可用性以及 Apple 服务状态。"
+          ]
+        },
+        {
+          "heading": "支持与诊断",
+          "paragraphs": [
+            "LibriAir 可能提供可选的支持工具，包括带有诊断附件的手动邮件流程。是否发送支持邮件由你决定。请勿滥用支持渠道，也不要通过支持渠道传输违法内容。"
+          ]
+        },
+        {
+          "heading": "可接受使用",
+          "list": [
+            "不得将 LibriAir 用于违法、侵权或滥用行为。",
+            "不得尝试绕过应用安全机制、权益校验或平台保护。",
+            "不得干扰应用基础设施、数据完整性或服务稳定性。"
+          ]
+        },
+        {
+          "heading": "服务变更",
+          "paragraphs": [
+            "LibriAir 的功能可能随时被修改、增加、限制或移除，包括功能门槛、来源支持、同步行为和缓存处理。"
+          ]
+        },
+        {
+          "heading": "知识产权",
+          "paragraphs": [
+            "LibriAir 及相关材料受知识产权法律保护。除上述有限许可外，不向你转让任何所有权。"
+          ]
+        },
+        {
+          "heading": "免责声明",
+          "paragraphs": [
+            "在法律允许的最大范围内，LibriAir 按“现状”和“现有”基础提供，不附带任何形式的明示或默示保证。"
+          ]
+        },
+        {
+          "heading": "责任限制",
+          "paragraphs": [
+            "在法律允许的最大范围内，开发者不对因使用 LibriAir 而产生的间接、附带、特殊、后果性或惩罚性损害负责，也不对数据、内容、收入或商业机会损失负责。"
+          ]
+        },
+        {
+          "heading": "终止",
+          "paragraphs": [
+            "在有必要保护用户、执行本条款、遵守法律或防止滥用时，LibriAir 的使用可能被暂停或终止。"
+          ]
+        },
+        {
+          "heading": "条款更新",
+          "paragraphs": [
+            "本条款与条件可能会不时更新。更新生效后继续使用 LibriAir，表示你接受更新后的条款。"
+          ]
+        },
+        {
+          "heading": "联系我们",
+          "paragraphs": [
+            "如果你对本条款有疑问，请联系 <a href=\"mailto:support@frank-s-chen.link\">support@frank-s-chen.link</a>。"
+          ]
+        }
+      ]
+    }
+  }
+}

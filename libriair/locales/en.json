@@ -1,0 +1,220 @@
+{
+  "site": {
+    "appName": "LibriAir",
+    "languageLabel": "Language",
+    "languages": {
+      "en": "English",
+      "zh-Hans": "简体中文"
+    }
+  },
+  "pages": {
+    "privacy": {
+      "browserTitle": "LibriAir Privacy Policy",
+      "title": "LibriAir Privacy Policy",
+      "lastUpdatedLabel": "Last updated:",
+      "lastUpdatedDate": "April 17, 2026",
+      "translationNotice": null,
+      "intro": [
+        "This Privacy Policy explains how LibriAir handles data when you use the app."
+      ],
+      "sections": [
+        {
+          "heading": "Who We Are",
+          "paragraphs": [
+            "LibriAir is developed and operated by an independent developer. If you have privacy questions, contact <a href=\"mailto:support@frank-s-chen.link\">support@frank-s-chen.link</a>."
+          ]
+        },
+        {
+          "heading": "Data LibriAir Processes",
+          "paragraphs": [
+            "Depending on the features you use, LibriAir may process the following categories of data:"
+          ],
+          "list": [
+            "<strong>Library and reading data:</strong> imported books and comics, file metadata, reading progress, bookmarks, reader preferences, reading insights, and achievement data.",
+            "<strong>Comic source configuration data:</strong> source names, source types, endpoints, paths, and related configuration details.",
+            "<strong>Purchase entitlement data:</strong> App Store purchase status needed to unlock paid features.",
+            "<strong>Support diagnostics data:</strong> app version and build, device model and OS, locale and time zone, free disk space, library counts, selected app and reader settings, and recent source error messages when you choose to contact support."
+          ]
+        },
+        {
+          "heading": "How LibriAir Uses Data",
+          "list": [
+            "To provide core reading, library, import, and cache functionality.",
+            "To restore your reading position and settings.",
+            "To enable optional iCloud sync across your devices.",
+            "To validate in-app purchase entitlements through Apple services.",
+            "To diagnose and resolve issues when you request support."
+          ]
+        },
+        {
+          "heading": "Where Data Is Stored",
+          "paragraphs": [
+            "By default, LibriAir stores app data locally on your device. This includes your imported content and related app state."
+          ]
+        },
+        {
+          "heading": "iCloud and Cloud Sync",
+          "paragraphs": [
+            "If you enable iCloud sync, LibriAir syncs selected app data using Apple iCloud services, including CloudKit and iCloud key-value mechanisms. Synced data can include books, reading progress, selected settings, and comic source configuration data according to your sync options.",
+            "For supported credential workflows, credentials may be stored in Keychain and may become synchronizable through iCloud Keychain when the corresponding feature and sync option are enabled."
+          ]
+        },
+        {
+          "heading": "In-App Purchases",
+          "paragraphs": [
+            "LibriAir uses Apple StoreKit for in-app purchases. Payment processing is handled by Apple. LibriAir does not receive your full payment card details."
+          ]
+        },
+        {
+          "heading": "Support Emails and Diagnostics",
+          "paragraphs": [
+            "When you use the in-app support email flow, LibriAir prepares a diagnostics attachment to help troubleshooting. You choose whether to send the email. If you do not send it, the diagnostics are not delivered to the developer."
+          ]
+        },
+        {
+          "heading": "Crash and Reliability Information",
+          "paragraphs": [
+            "LibriAir can send crash diagnostics to help identify and fix stability problems. If you enable optional diagnostic event sharing, LibriAir may also send recent technical event logs, for example sync and support-flow events, that help reproduce issues. LibriAir does not send book or comic file contents in these diagnostics."
+          ]
+        },
+        {
+          "heading": "Data Sharing and Selling",
+          "paragraphs": [
+            "LibriAir does not sell personal data. Data is shared only when required to provide app functionality, process transactions through Apple, provide iCloud sync through Apple services, respond to support requests you initiate, or comply with legal obligations."
+          ]
+        },
+        {
+          "heading": "Retention",
+          "paragraphs": [
+            "Data stored locally remains on your device until you delete content, clear app data where available, or uninstall the app. Synced iCloud data may remain in your iCloud account according to Apple retention behavior and your iCloud account settings."
+          ]
+        },
+        {
+          "heading": "Your Choices",
+          "list": [
+            "Enable or disable iCloud sync in LibriAir settings.",
+            "Choose whether to initiate support email with diagnostics.",
+            "Delete imported content and app data from your device."
+          ]
+        },
+        {
+          "heading": "Children's Privacy",
+          "paragraphs": [
+            "LibriAir is not directed to children under the minimum age required by applicable law in your region."
+          ]
+        },
+        {
+          "heading": "Policy Changes",
+          "paragraphs": [
+            "This Privacy Policy may be updated from time to time. The updated version will include a revised Last updated date."
+          ]
+        },
+        {
+          "heading": "Contact",
+          "paragraphs": [
+            "For privacy questions or requests, contact <a href=\"mailto:support@frank-s-chen.link\">support@frank-s-chen.link</a>."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "browserTitle": "LibriAir Terms and Conditions",
+      "title": "LibriAir Terms and Conditions",
+      "lastUpdatedLabel": "Last updated:",
+      "lastUpdatedDate": "April 17, 2026",
+      "translationNotice": null,
+      "intro": [
+        "These Terms and Conditions govern your use of the LibriAir application."
+      ],
+      "sections": [
+        {
+          "heading": "Acceptance of Terms",
+          "paragraphs": [
+            "By downloading, installing, or using LibriAir, you agree to these Terms and Conditions. If you do not agree, do not use the app."
+          ]
+        },
+        {
+          "heading": "License and Use",
+          "paragraphs": [
+            "LibriAir grants you a personal, non-exclusive, non-transferable, revocable license to use the app in accordance with these terms and applicable law."
+          ]
+        },
+        {
+          "heading": "Your Content and Responsibilities",
+          "paragraphs": [
+            "You are responsible for the content you import, read, or connect to through LibriAir, including books, comics, and remote sources such as SMB, WebDAV, and OPDS.",
+            "You represent that you have the rights or permissions required to access and use that content."
+          ]
+        },
+        {
+          "heading": "Paid Features and In-App Purchases",
+          "paragraphs": [
+            "LibriAir offers paid features via Apple in-app purchases. Billing, payment processing, and refunds are handled according to Apple's rules and policies. Purchased feature access may depend on successful entitlement verification."
+          ]
+        },
+        {
+          "heading": "iCloud and Sync Features",
+          "paragraphs": [
+            "Some features allow syncing selected app data through Apple iCloud services. Sync availability depends on your Apple account status, device configuration, network availability, and Apple service availability."
+          ]
+        },
+        {
+          "heading": "Support and Diagnostics",
+          "paragraphs": [
+            "LibriAir may provide optional support tools, including a manual email flow with diagnostics attachments. You choose whether to send support emails. Do not use support channels abusively or to transmit unlawful material."
+          ]
+        },
+        {
+          "heading": "Acceptable Use",
+          "list": [
+            "Do not use LibriAir for unlawful, infringing, or abusive activity.",
+            "Do not attempt to bypass app security, entitlement checks, or platform protections.",
+            "Do not interfere with app infrastructure, data integrity, or service stability."
+          ]
+        },
+        {
+          "heading": "Service Changes",
+          "paragraphs": [
+            "LibriAir features may be modified, added, restricted, or removed at any time, including feature gating, source support, sync behavior, and cache handling."
+          ]
+        },
+        {
+          "heading": "Intellectual Property",
+          "paragraphs": [
+            "LibriAir and related materials are protected by intellectual property laws. Except for the limited license above, no ownership rights are transferred to you."
+          ]
+        },
+        {
+          "heading": "Disclaimers",
+          "paragraphs": [
+            "LibriAir is provided on an \"as is\" and \"as available\" basis, to the maximum extent permitted by law, without warranties of any kind, whether express or implied."
+          ]
+        },
+        {
+          "heading": "Limitation of Liability",
+          "paragraphs": [
+            "To the fullest extent permitted by law, the developer is not liable for indirect, incidental, special, consequential, or punitive damages, or for loss of data, content, revenue, or business opportunities arising from use of LibriAir."
+          ]
+        },
+        {
+          "heading": "Termination",
+          "paragraphs": [
+            "Use of LibriAir may be suspended or terminated where necessary to protect users, enforce these terms, comply with law, or prevent abuse."
+          ]
+        },
+        {
+          "heading": "Changes to Terms",
+          "paragraphs": [
+            "These Terms and Conditions may be updated from time to time. Continued use of LibriAir after updates take effect means you accept the updated terms."
+          ]
+        },
+        {
+          "heading": "Contact",
+          "paragraphs": [
+            "If you have questions about these terms, contact <a href=\"mailto:support@frank-s-chen.link\">support@frank-s-chen.link</a>."
+          ]
+        }
+      ]
+    }
+  }
+}
