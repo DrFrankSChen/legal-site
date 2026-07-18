@@ -1,0 +1,218 @@
+{
+  "site": {
+    "appName": "Sudoku Air",
+    "languageLabel": "Language",
+    "languages": {
+      "en": "English",
+      "zh-Hans": "简体中文"
+    }
+  },
+  "pages": {
+    "privacy": {
+      "browserTitle": "Sudoku Air Privacy Policy",
+      "title": "Sudoku Air Privacy Policy",
+      "lastUpdatedLabel": "Last updated:",
+      "lastUpdatedDate": "July 18, 2026",
+      "translationNotice": null,
+      "intro": [
+        "This Privacy Policy explains how Sudoku Air handles data when you use the app."
+      ],
+      "sections": [
+        {
+          "heading": "Who We Are",
+          "paragraphs": [
+            "Sudoku Air is developed and operated by an independent developer. For privacy questions, contact <a href=\"mailto:support@frank-s-chen.link\">support@frank-s-chen.link</a>."
+          ]
+        },
+        {
+          "heading": "Data Processed by the App",
+          "paragraphs": [
+            "Sudoku Air processes the following data to provide its features:"
+          ],
+          "list": [
+            "<strong>Gameplay data:</strong> puzzles, entries, notes, elapsed time, mistakes, hints, completion status, daily-challenge status, and game statistics.",
+            "<strong>Preferences:</strong> timer, highlighting, notes, sound, haptic, appearance, and language settings.",
+            "<strong>iCloud availability:</strong> the app checks whether iCloud is available so it can display sync status and synchronize supported game data."
+          ]
+        },
+        {
+          "heading": "Local Storage",
+          "paragraphs": [
+            "Gameplay data and statistics are stored locally on your device using Apple system storage. Preferences are stored locally using Apple UserDefaults."
+          ]
+        },
+        {
+          "heading": "Private iCloud Sync",
+          "paragraphs": [
+            "When iCloud is available, Sudoku Air may synchronize gameplay data and statistics through Apple CloudKit so they can be available on your devices signed in to the same iCloud account.",
+            "The synchronized records are stored in your private CloudKit database. The developer does not operate a separate server for Sudoku Air and cannot view the records in your private CloudKit database through developer tools. Apple processes iCloud data according to its own terms and privacy policies."
+          ]
+        },
+        {
+          "heading": "No Advertising, Analytics, or Tracking",
+          "paragraphs": [
+            "The current version of Sudoku Air contains no advertising SDK, third-party analytics SDK, or tracking technology. The app does not sell personal data and does not track you across apps or websites owned by other companies."
+          ]
+        },
+        {
+          "heading": "No Account or Payment Data",
+          "paragraphs": [
+            "Sudoku Air does not create a developer-operated account and does not request your name, email address, phone number, or payment information. The current version does not offer in-app purchases."
+          ]
+        },
+        {
+          "heading": "Diagnostics Provided by Apple",
+          "paragraphs": [
+            "Apple may provide the developer with crash or performance information according to your device analytics settings and Apple's privacy practices. Sudoku Air does not include a separate crash-reporting SDK."
+          ]
+        },
+        {
+          "heading": "Retention and Deletion",
+          "paragraphs": [
+            "Local app data remains on your device until you remove it through available system controls or uninstall the app. Synced data may remain in your private iCloud database until you remove the app's iCloud data using Apple-provided account or device controls."
+          ]
+        },
+        {
+          "heading": "Children's Privacy",
+          "paragraphs": [
+            "Sudoku Air is a general-audience puzzle game and does not knowingly collect personal information from children. The app is not enrolled in the App Store Kids Category."
+          ]
+        },
+        {
+          "heading": "Changes to This Policy",
+          "paragraphs": [
+            "This Privacy Policy may be updated if the app's features or data practices change. The updated policy will show a revised Last updated date."
+          ]
+        },
+        {
+          "heading": "Contact",
+          "paragraphs": [
+            "For privacy questions or requests, contact <a href=\"mailto:support@frank-s-chen.link\">support@frank-s-chen.link</a>."
+          ]
+        }
+      ]
+    },
+    "support": {
+      "browserTitle": "Sudoku Air Support",
+      "title": "Sudoku Air Support",
+      "lastUpdatedLabel": "Last updated:",
+      "lastUpdatedDate": "July 18, 2026",
+      "translationNotice": null,
+      "intro": [
+        "Find help for Sudoku Air or contact the developer."
+      ],
+      "sections": [
+        {
+          "heading": "Contact Support",
+          "paragraphs": [
+            "Email <a href=\"mailto:support@frank-s-chen.link\">support@frank-s-chen.link</a>. Please include the app version, your device model, iOS or iPadOS version, and a short description of the problem. Do not include sensitive personal information."
+          ]
+        },
+        {
+          "heading": "iCloud Sync",
+          "paragraphs": [
+            "Open Sudoku Air Settings to check the iCloud Sync status. Confirm that your device is signed in to iCloud and has a working network connection. Sync is handled by Apple and may not be immediate."
+          ]
+        },
+        {
+          "heading": "Offline Play",
+          "paragraphs": [
+            "All puzzles are included in the app. You can start and continue games without an internet connection. Changes made offline can synchronize after iCloud becomes available again."
+          ]
+        },
+        {
+          "heading": "Privacy",
+          "paragraphs": [
+            "Read the <a href=\"./privacy-policy.html?lang=en\">Sudoku Air Privacy Policy</a> for details about local storage and private iCloud sync."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "browserTitle": "Sudoku Air Terms and Conditions",
+      "title": "Sudoku Air Terms and Conditions",
+      "lastUpdatedLabel": "Last updated:",
+      "lastUpdatedDate": "July 18, 2026",
+      "translationNotice": null,
+      "intro": [
+        "These Terms and Conditions govern your use of the Sudoku Air application. They supplement Apple's applicable Standard End User License Agreement."
+      ],
+      "sections": [
+        {
+          "heading": "Acceptance of Terms",
+          "paragraphs": [
+            "By downloading, installing, or using Sudoku Air, you agree to these Terms and Conditions. If you do not agree, do not use the app."
+          ]
+        },
+        {
+          "heading": "License and Permitted Use",
+          "paragraphs": [
+            "You receive a personal, limited, non-exclusive, non-transferable, revocable license to use Sudoku Air for lawful personal entertainment in accordance with these terms and applicable Apple terms."
+          ]
+        },
+        {
+          "heading": "Game Content",
+          "paragraphs": [
+            "Sudoku Air includes procedurally generated Sudoku puzzles and may transform them to provide additional variations. Difficulty labels are intended as general gameplay categories and are not standardized competitive ratings."
+          ]
+        },
+        {
+          "heading": "Game Data and iCloud",
+          "paragraphs": [
+            "The app stores game progress and statistics locally and may synchronize supported data through your private iCloud database. Sync depends on your Apple account, device configuration, network connection, and Apple service availability."
+          ]
+        },
+        {
+          "heading": "Current Free Version",
+          "paragraphs": [
+            "The current version is provided without charge and contains no advertising or in-app purchases. Future versions may change available features or business model, subject to applicable law, App Store requirements, and updated disclosures."
+          ]
+        },
+        {
+          "heading": "Acceptable Use",
+          "list": [
+            "Do not use Sudoku Air for unlawful or abusive activity.",
+            "Do not attempt to bypass platform protections or interfere with app data integrity.",
+            "Do not redistribute the app or its protected assets except where applicable law or Apple terms permit it."
+          ]
+        },
+        {
+          "heading": "Intellectual Property",
+          "paragraphs": [
+            "Sudoku Air, its code, visual design, and related assets are protected by applicable intellectual property laws. No ownership rights are transferred to you."
+          ]
+        },
+        {
+          "heading": "Availability and Changes",
+          "paragraphs": [
+            "The app and iCloud features may be updated, interrupted, restricted, or discontinued. Updates may add, modify, or remove features."
+          ]
+        },
+        {
+          "heading": "Disclaimer",
+          "paragraphs": [
+            "To the maximum extent permitted by law, Sudoku Air is provided on an \"as is\" and \"as available\" basis without warranties of any kind."
+          ]
+        },
+        {
+          "heading": "Limitation of Liability",
+          "paragraphs": [
+            "To the fullest extent permitted by law, the developer is not liable for indirect, incidental, special, consequential, or punitive damages, or for loss of app data, arising from use of or inability to use Sudoku Air."
+          ]
+        },
+        {
+          "heading": "Changes to These Terms",
+          "paragraphs": [
+            "These terms may be updated from time to time. Continued use after an update takes effect means you accept the updated terms, to the extent permitted by law."
+          ]
+        },
+        {
+          "heading": "Contact",
+          "paragraphs": [
+            "For questions about these terms, contact <a href=\"mailto:support@frank-s-chen.link\">support@frank-s-chen.link</a>."
+          ]
+        }
+      ]
+    }
+  }
+}

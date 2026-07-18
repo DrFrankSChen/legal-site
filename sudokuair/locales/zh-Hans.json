@@ -1,0 +1,218 @@
+{
+  "site": {
+    "appName": "Sudoku Air",
+    "languageLabel": "语言",
+    "languages": {
+      "en": "English",
+      "zh-Hans": "简体中文"
+    }
+  },
+  "pages": {
+    "privacy": {
+      "browserTitle": "Sudoku Air 隐私政策",
+      "title": "Sudoku Air 隐私政策",
+      "lastUpdatedLabel": "最后更新：",
+      "lastUpdatedDate": "2026 年 7 月 18 日",
+      "translationNotice": "本中文版本为便于理解而提供；如不同语言版本存在差异，以英文版本为准，但适用法律另有规定的除外。",
+      "intro": [
+        "本隐私政策说明你在使用 Sudoku Air 时，应用如何处理相关数据。"
+      ],
+      "sections": [
+        {
+          "heading": "关于我们",
+          "paragraphs": [
+            "Sudoku Air 由独立开发者开发和运营。如有隐私相关问题，请联系 <a href=\"mailto:support@frank-s-chen.link\">support@frank-s-chen.link</a>。"
+          ]
+        },
+        {
+          "heading": "应用处理的数据",
+          "paragraphs": [
+            "Sudoku Air 为提供功能会处理以下数据："
+          ],
+          "list": [
+            "<strong>游戏数据：</strong>数独题目、填入的数字、笔记、用时、错误次数、提示、完成状态、每日挑战状态以及游戏统计。",
+            "<strong>偏好设置：</strong>计时器、高亮、笔记、声音、触感、外观和语言设置。",
+            "<strong>iCloud 可用状态：</strong>应用会检查 iCloud 是否可用，以显示同步状态并同步支持的游戏数据。"
+          ]
+        },
+        {
+          "heading": "本地存储",
+          "paragraphs": [
+            "游戏数据和统计信息通过 Apple 系统存储保存在你的设备本地。偏好设置通过 Apple UserDefaults 保存在本地。"
+          ]
+        },
+        {
+          "heading": "私有 iCloud 同步",
+          "paragraphs": [
+            "当 iCloud 可用时，Sudoku Air 可能通过 Apple CloudKit 同步游戏数据和统计信息，使其可在登录同一 iCloud 账户的设备上使用。",
+            "同步记录保存在你的私有 CloudKit 数据库中。开发者不为 Sudoku Air 运营独立服务器，也无法通过开发者工具查看你私有 CloudKit 数据库中的记录。Apple 会按照其自身条款和隐私政策处理 iCloud 数据。"
+          ]
+        },
+        {
+          "heading": "无广告、分析或跟踪",
+          "paragraphs": [
+            "当前版本的 Sudoku Air 不包含广告 SDK、第三方分析 SDK 或跟踪技术。应用不会出售个人数据，也不会跨其他公司的应用或网站跟踪你。"
+          ]
+        },
+        {
+          "heading": "无应用账户或支付数据",
+          "paragraphs": [
+            "Sudoku Air 不会创建由开发者运营的账户，也不会要求你提供姓名、电子邮件地址、电话号码或支付信息。当前版本不提供应用内购买。"
+          ]
+        },
+        {
+          "heading": "Apple 提供的诊断信息",
+          "paragraphs": [
+            "Apple 可能根据你的设备分析设置以及 Apple 的隐私实践向开发者提供崩溃或性能信息。Sudoku Air 不包含独立的崩溃报告 SDK。"
+          ]
+        },
+        {
+          "heading": "保留与删除",
+          "paragraphs": [
+            "本地应用数据会保留在你的设备上，直到你通过可用的系统控制将其移除或卸载应用。同步数据可能保留在你的私有 iCloud 数据库中，直到你使用 Apple 提供的账户或设备控制删除该应用的 iCloud 数据。"
+          ]
+        },
+        {
+          "heading": "儿童隐私",
+          "paragraphs": [
+            "Sudoku Air 是一款面向一般用户的益智游戏，不会有意收集儿童的个人信息。本应用未加入 App Store 儿童类别。"
+          ]
+        },
+        {
+          "heading": "政策变更",
+          "paragraphs": [
+            "如果应用功能或数据处理方式发生变化，本隐私政策可能会更新。更新后的政策将显示修订后的“最后更新”日期。"
+          ]
+        },
+        {
+          "heading": "联系我们",
+          "paragraphs": [
+            "如有隐私相关问题或请求，请联系 <a href=\"mailto:support@frank-s-chen.link\">support@frank-s-chen.link</a>。"
+          ]
+        }
+      ]
+    },
+    "support": {
+      "browserTitle": "Sudoku Air 支持",
+      "title": "Sudoku Air 支持",
+      "lastUpdatedLabel": "最后更新：",
+      "lastUpdatedDate": "2026 年 7 月 18 日",
+      "translationNotice": null,
+      "intro": [
+        "你可以在这里获取 Sudoku Air 帮助或联系开发者。"
+      ],
+      "sections": [
+        {
+          "heading": "联系支持",
+          "paragraphs": [
+            "请发送邮件至 <a href=\"mailto:support@frank-s-chen.link\">support@frank-s-chen.link</a>。请提供应用版本、设备型号、iOS 或 iPadOS 版本以及问题的简短说明。请勿包含敏感个人信息。"
+          ]
+        },
+        {
+          "heading": "iCloud 同步",
+          "paragraphs": [
+            "请打开 Sudoku Air 设置查看 iCloud 同步状态，并确认设备已登录 iCloud 且网络连接正常。同步由 Apple 处理，可能不会立即完成。"
+          ]
+        },
+        {
+          "heading": "离线游戏",
+          "paragraphs": [
+            "所有题目都已包含在应用中。即使没有网络连接，你也可以开始或继续游戏。离线产生的更改可在 iCloud 恢复可用后同步。"
+          ]
+        },
+        {
+          "heading": "隐私",
+          "paragraphs": [
+            "有关本地存储和私有 iCloud 同步的详细信息，请阅读 <a href=\"./privacy-policy.html?lang=zh-Hans\">Sudoku Air 隐私政策</a>。"
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "browserTitle": "Sudoku Air 条款与条件",
+      "title": "Sudoku Air 条款与条件",
+      "lastUpdatedLabel": "最后更新：",
+      "lastUpdatedDate": "2026 年 7 月 18 日",
+      "translationNotice": "本中文版本为便于理解而提供；如不同语言版本存在差异，以英文版本为准，但适用法律另有规定的除外。",
+      "intro": [
+        "本条款与条件适用于你对 Sudoku Air 应用的使用，并作为 Apple 适用的标准最终用户许可协议的补充。"
+      ],
+      "sections": [
+        {
+          "heading": "接受条款",
+          "paragraphs": [
+            "当你下载、安装或使用 Sudoku Air 时，即表示你同意本条款与条件。如果你不同意，请不要使用本应用。"
+          ]
+        },
+        {
+          "heading": "许可与允许的使用",
+          "paragraphs": [
+            "你获得一项个人的、有限的、非独占的、不可转让的、可撤销的许可，可依照本条款和适用的 Apple 条款，将 Sudoku Air 用于合法的个人娱乐。"
+          ]
+        },
+        {
+          "heading": "游戏内容",
+          "paragraphs": [
+            "Sudoku Air 包含通过程序生成的数独题目，并可能对其进行变换以提供更多变化。难度标签仅作为一般游戏分类，并非标准化竞技评级。"
+          ]
+        },
+        {
+          "heading": "游戏数据与 iCloud",
+          "paragraphs": [
+            "应用会在本地保存游戏进度和统计信息，并可能通过你的私有 iCloud 数据库同步支持的数据。同步取决于你的 Apple 账户、设备配置、网络连接和 Apple 服务的可用性。"
+          ]
+        },
+        {
+          "heading": "当前免费版本",
+          "paragraphs": [
+            "当前版本免费提供，不包含广告或应用内购买。未来版本可能在遵守适用法律、App Store 要求并更新相关披露的前提下调整功能或商业模式。"
+          ]
+        },
+        {
+          "heading": "可接受使用",
+          "list": [
+            "不得将 Sudoku Air 用于违法或滥用行为。",
+            "不得尝试绕过平台保护或干扰应用数据完整性。",
+            "除适用法律或 Apple 条款允许外，不得重新分发应用或其受保护资产。"
+          ]
+        },
+        {
+          "heading": "知识产权",
+          "paragraphs": [
+            "Sudoku Air、其代码、视觉设计和相关资产受适用知识产权法律保护。不会向你转让任何所有权。"
+          ]
+        },
+        {
+          "heading": "可用性与变更",
+          "paragraphs": [
+            "应用和 iCloud 功能可能被更新、中断、限制或停止。更新可能增加、修改或移除功能。"
+          ]
+        },
+        {
+          "heading": "免责声明",
+          "paragraphs": [
+            "在法律允许的最大范围内，Sudoku Air 按“现状”和“现有”基础提供，不附带任何形式的保证。"
+          ]
+        },
+        {
+          "heading": "责任限制",
+          "paragraphs": [
+            "在法律允许的最大范围内，开发者不对因使用或无法使用 Sudoku Air 而产生的间接、附带、特殊、后果性或惩罚性损害，或应用数据损失负责。"
+          ]
+        },
+        {
+          "heading": "条款变更",
+          "paragraphs": [
+            "本条款可能会不时更新。在法律允许的范围内，更新生效后继续使用应用即表示你接受更新后的条款。"
+          ]
+        },
+        {
+          "heading": "联系我们",
+          "paragraphs": [
+            "如对本条款有疑问，请联系 <a href=\"mailto:support@frank-s-chen.link\">support@frank-s-chen.link</a>。"
+          ]
+        }
+      ]
+    }
+  }
+}
