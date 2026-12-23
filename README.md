@@ -11,16 +11,16 @@ Static legal-doc site for Frank Chen apps.
 
 ## URL design
 
-- `https://legal.frank-s-chen.link/libriair/privacy-policy.html?lang=en`
-- `https://legal.frank-s-chen.link/libriair/privacy-policy.html?lang=zh-Hans`
-- `https://legal.frank-s-chen.link/libriair/terms-and-conditions.html?lang=en`
-- `https://legal.frank-s-chen.link/libriair/terms-and-conditions.html?lang=zh-Hans`
-- `https://legal.frank-s-chen.link/sudokuair/privacy-policy.html?lang=en`
-- `https://legal.frank-s-chen.link/sudokuair/privacy-policy.html?lang=zh-Hans`
-- `https://legal.frank-s-chen.link/sudokuair/terms-and-conditions.html?lang=en`
-- `https://legal.frank-s-chen.link/sudokuair/terms-and-conditions.html?lang=zh-Hans`
-- `https://legal.frank-s-chen.link/sudokuair/support.html?lang=en`
-- `https://legal.frank-s-chen.link/sudokuair/support.html?lang=zh-Hans`
+- `https://legal.frankschen.com/libriair/privacy-policy.html?lang=en`
+- `https://legal.frankschen.com/libriair/privacy-policy.html?lang=zh-Hans`
+- `https://legal.frankschen.com/libriair/terms-and-conditions.html?lang=en`
+- `https://legal.frankschen.com/libriair/terms-and-conditions.html?lang=zh-Hans`
+- `https://legal.frankschen.com/sudokuair/privacy-policy.html?lang=en`
+- `https://legal.frankschen.com/sudokuair/privacy-policy.html?lang=zh-Hans`
+- `https://legal.frankschen.com/sudokuair/terms-and-conditions.html?lang=en`
+- `https://legal.frankschen.com/sudokuair/terms-and-conditions.html?lang=zh-Hans`
+- `https://legal.frankschen.com/sudokuair/support.html?lang=en`
+- `https://legal.frankschen.com/sudokuair/support.html?lang=zh-Hans`
 
 The pages also provide an in-page language switcher. The switch updates the
 `lang` query parameter so app links and browser shares stay stable.
